@@ -1,4 +1,4 @@
-# 100% tool fait avec ia tout dans un seul fichier dit merci deepseek trdbl
+# 100% tool fait avec ia est ferantique dit avoir pris du temps 
 import os
 import sys
 import ctypes
@@ -4503,3 +4503,4 @@ if __name__ == '__main__':
         clear()
         print(f'{RED}\n[!] Tool ferme par l\'utilisateur.{RESET}')
         sys.exit()
+# crack by satan
